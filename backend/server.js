@@ -10,7 +10,7 @@ const app = express()
 
 app.use(
   cors({
-    origin: process.env.CLIENT_URL || 'http://localhost:5173',
+    origin: process.env.CLIENT_URL || 'http://localhost:5173' || 'https://frontend-gamma-one-k9qpdl3vtm.vercel.app',
     credentials: true
   })
 )
