@@ -23,7 +23,7 @@ const port = Number(process.env.PORT || 5000)
 
 if (!process.env.JWT_SECRET) {
   console.error(
-    'JWT_SECRET is missing. Copy backend/.env.example to backend/.env and set a secret.'
+    'JWT_SECRET is missing. '
   )
   process.exit(1)
 }
