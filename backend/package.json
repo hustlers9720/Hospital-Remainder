@@ -1,0 +1,23 @@
+{
+  "name": "hospital-appointment-reminder-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "test:reminders": "node --test utils/reminderPlan.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb-memory-server": "^11.3.0",
+    "mongoose": "^9.11.4",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^8.0.2",
+    "nodemon": "^3.1.14"
+  }
+}
